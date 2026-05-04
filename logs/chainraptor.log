@@ -1,0 +1,39 @@
+[2026-05-03 19:20:10] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 19:20:10] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 19:30:46] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 19:30:46] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 19:43:20] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 19:43:20] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 19:44:19] [INFO    ] ChainRaptor :: [AI] converse: can you pentest a web site
+[2026-05-03 19:44:19] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:45:44] [INFO    ] ChainRaptor :: [AI] converse: can you perform OSINT
+[2026-05-03 19:45:44] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:46:34] [INFO    ] ChainRaptor :: [AI] converse: did i gave any api key
+[2026-05-03 19:46:34] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:46:59] [INFO    ] ChainRaptor :: [AI] converse: then how are you answering it
+[2026-05-03 19:46:59] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:47:17] [INFO    ] ChainRaptor :: [AI] converse: exit
+[2026-05-03 19:47:17] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:47:29] [INFO    ] ChainRaptor :: [AI] converse: reset
+[2026-05-03 19:47:29] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:53:04] [INFO    ] ChainRaptor :: [AI] converse: cleafr
+[2026-05-03 19:53:04] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:53:10] [INFO    ] ChainRaptor :: [AI] converse: clear
+[2026-05-03 19:53:10] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:54:01] [INFO    ] ChainRaptor :: [AI] converse: setup
+[2026-05-03 19:54:01] [INFO    ] ChainRaptor :: AUDIT | converse | ai | N/A
+[2026-05-03 19:54:25] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 19:54:25] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 19:54:54] [INFO    ] ChainRaptor :: AUDIT | module_launch | dashboard | N/A
+[2026-05-03 19:54:54] [INFO    ] ChainRaptor :: [DASHBOARD] start: port 8443
+[2026-05-03 19:54:54] [INFO    ] ChainRaptor :: AUDIT | start | dashboard | N/A
+[2026-05-03 19:55:04] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 19:55:04] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 20:02:07] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 20:02:07] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 20:03:13] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 20:03:13] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 20:16:57] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 20:16:57] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized
+[2026-05-03 20:24:27] [INFO    ] ChainRaptor :: ChainRaptor logger initialized
+[2026-05-03 20:24:27] [INFO    ] ChainRaptor :: ChainRaptor Engine initialized

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "chainraptor-ai": {
+      "command": "python",
+      "args": [
+        "C:/Users/bahar/Downloads/ChainRaptor/chainraptor_mcp.py"
+      ],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
